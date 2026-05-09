@@ -1,0 +1,61 @@
+{
+  "randomplacement.title": "Random Placement",
+
+  "randomplacement.category.general": "Основные",
+  "randomplacement.category.custom": "Пользовательские настройки",
+  "randomplacement.category.rules": "Правила",
+  "randomplacement.category.pattern": "Паттерн",
+  "randomplacement.custom.slots": "Вероятности слотов",
+
+  "randomplacement.option.mode": "Режим размещения",
+  "randomplacement.option.position": "Позиция оверлея",
+  "randomplacement.option.icon": "Иконка оверлея",
+
+  "randomplacement.tooltip.mode": "Выбирает алгоритм автоматического переключения слотов после установки блока.",
+  "randomplacement.tooltip.position": "Изменяет положение иконки относительно прицела.",
+  "randomplacement.tooltip.icon": "Изменяет отображаемую иконку режима.",
+
+  "randomplacement.custom.randomness": "Случайность",
+  "randomplacement.custom.max_repeat": "Максимальный повтор",
+  "randomplacement.custom.min_gap": "Минимальный промежуток",
+  "randomplacement.custom.blacklist": "Недавний чёрный список",
+  "randomplacement.custom.diversity": "Бонус разнообразия",
+
+  "randomplacement.tooltip.randomness": "Управляет степенью случайности выбора слотов. Более высокие значения делают распределение менее предсказуемым.",
+  "randomplacement.tooltip.max_repeat": "Максимальное количество подряд идущих повторов одного слота до применения штрафа.",
+  "randomplacement.tooltip.min_gap": "Предотвращает слишком быстрое повторное появление недавно использованных слотов.",
+  "randomplacement.tooltip.blacklist": "Временно подавляет недавно использованные слоты с помощью сильных штрафов.",
+  "randomplacement.tooltip.diversity": "Повышает шанс редко используемых слотов для лучшего распределения блоков.",
+
+  "randomplacement.rules.enable": "Включить систему правил",
+
+  "randomplacement.rule.no_same_twice": "Без повторов подряд",
+  "randomplacement.rule.avoid_last": "Избегать прошлого слота",
+  "randomplacement.rule.anti_cluster": "Антикластер",
+  "randomplacement.rule.weighted_history": "Взвешенная история",
+  "randomplacement.rule.hard_locks": "Жёсткие блокировки",
+
+  "randomplacement.tooltip.rules_enable": "Включает продвинутую систему модификации весов слотов.",
+  "randomplacement.tooltip.no_same_twice": "Сильно снижает шанс повторного выбора предыдущего слота.",
+  "randomplacement.tooltip.avoid_last": "Немного уменьшает приоритет последнего использованного слота.",
+  "randomplacement.tooltip.anti_cluster": "Снижает вероятность слишком часто используемых слотов.",
+  "randomplacement.tooltip.weighted_history": "Балансирует использование слотов на основе общей истории использования.",
+  "randomplacement.tooltip.hard_locks": "Применяет сильный множитель веса к закреплённым слотам.",
+
+  "randomplacement.pattern": "Строка паттерна",
+  "randomplacement.tooltip.pattern": "Определяет детерминированную последовательность слотов с помощью букв A-I. Пример: AABBCAC",
+
+  "randomplacement.slot.0": "Слот 1",
+  "randomplacement.slot.1": "Слот 2",
+  "randomplacement.slot.2": "Слот 3",
+  "randomplacement.slot.3": "Слот 4",
+  "randomplacement.slot.4": "Слот 5",
+  "randomplacement.slot.5": "Слот 6",
+  "randomplacement.slot.6": "Слот 7",
+  "randomplacement.slot.7": "Слот 8",
+  "randomplacement.slot.8": "Слот 9",
+
+  "randomplacement.tooltip.slot": "Базовая вероятность выбора данного слота хотбара.",
+
+  "key.random-placement.toggle": "Переключить Random Placement"
+}

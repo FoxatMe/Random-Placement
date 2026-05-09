@@ -1,0 +1,61 @@
+{
+  "randomplacement.title": "Random Placement",
+
+  "randomplacement.category.general": "General",
+  "randomplacement.category.custom": "Custom Settings",
+  "randomplacement.category.rules": "Rules",
+  "randomplacement.category.pattern": "Pattern",
+  "randomplacement.custom.slots": "Slot Chances",
+
+  "randomplacement.option.mode": "Placement Mode",
+  "randomplacement.option.position": "Overlay Position",
+  "randomplacement.option.icon": "Overlay Icon",
+
+  "randomplacement.tooltip.mode": "Selects the active slot selection algorithm used after successful block placement.",
+  "randomplacement.tooltip.position": "Changes the overlay icon position around the crosshair.",
+  "randomplacement.tooltip.icon": "Changes the overlay icon texture.",
+
+  "randomplacement.custom.randomness": "Randomness",
+  "randomplacement.custom.max_repeat": "Maximum Repeat",
+  "randomplacement.custom.min_gap": "Minimum Gap",
+  "randomplacement.custom.blacklist": "Recent Blacklist",
+  "randomplacement.custom.diversity": "Diversity Boost",
+
+  "randomplacement.tooltip.randomness": "Controls random weight variation. Higher values produce more chaotic slot selection.",
+  "randomplacement.tooltip.max_repeat": "Maximum allowed consecutive usage of the same slot before suppression activates.",
+  "randomplacement.tooltip.min_gap": "Prevents recently used slots from reappearing too quickly.",
+  "randomplacement.tooltip.blacklist": "Temporarily suppresses recently used slots using aggressive penalties.",
+  "randomplacement.tooltip.diversity": "Boosts underused slots to improve long-term placement balance.",
+
+  "randomplacement.rules.enable": "Enable Rule System",
+
+  "randomplacement.rule.no_same_twice": "No Same Twice",
+  "randomplacement.rule.avoid_last": "Avoid Last Slot",
+  "randomplacement.rule.anti_cluster": "Anti Cluster",
+  "randomplacement.rule.weighted_history": "Weighted History",
+  "randomplacement.rule.hard_locks": "Hard Locks",
+
+  "randomplacement.tooltip.rules_enable": "Enables advanced runtime weight modification rules.",
+  "randomplacement.tooltip.no_same_twice": "Strongly reduces the probability of selecting the previously used slot.",
+  "randomplacement.tooltip.avoid_last": "Softly lowers the priority of the previously used slot.",
+  "randomplacement.tooltip.anti_cluster": "Reduces probability of slots that are appearing too frequently.",
+  "randomplacement.tooltip.weighted_history": "Balances slot usage using long-term historical frequency tracking.",
+  "randomplacement.tooltip.hard_locks": "Applies a strong weight multiplier to locked slots.",
+
+  "randomplacement.pattern": "Pattern String",
+  "randomplacement.tooltip.pattern": "Defines deterministic slot order using letters A-I. Example: AABBCAC",
+
+  "randomplacement.slot.0": "Slot 1",
+  "randomplacement.slot.1": "Slot 2",
+  "randomplacement.slot.2": "Slot 3",
+  "randomplacement.slot.3": "Slot 4",
+  "randomplacement.slot.4": "Slot 5",
+  "randomplacement.slot.5": "Slot 6",
+  "randomplacement.slot.6": "Slot 7",
+  "randomplacement.slot.7": "Slot 8",
+  "randomplacement.slot.8": "Slot 9",
+
+  "randomplacement.tooltip.slot": "Base selection probability for this hotbar slot.",
+
+  "key.random-placement.toggle": "Toggle Random Placement"
+}

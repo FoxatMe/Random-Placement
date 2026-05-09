@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "random-placement",
+	"version": "${version}",
+	"name": "Random Placement",
+	"description": "This lightweight mod adds the ability to randomly place blocks from the hotbar!",
+	"authors": [
+		"FoxatMe"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/Random-Placement",
+		"sources": "https://github.com/FoxatMe/Random-Placement",
+        "issues": "https://github.com/FoxatMe/Random-Placement/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/random-placement/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.foxatme.client.RandomPlacementClient"
+		],
+        "modmenu": [
+          "dev.foxatme.config.ModMenu"
+        ]
+	},
+	"mixins": [
+		"random-placement.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
