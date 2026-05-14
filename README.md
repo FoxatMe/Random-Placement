@@ -1,16 +1,27 @@
 ![Random Placement Preview](https://i.imgur.com/GMIHwnE.png)
 
-Random Placement is a client-side Fabric mod that changes the way hotbar block selection works during building.
+A lightweight client-side Fabric mod that automatically switches your hotbar slot after placing blocks.
 
-Instead of always placing blocks from the currently selected slot or requiring manual slot switching, the mod dynamically selects the next hotbar slot according to configurable algorithms and behavioral rules.
+The mod is designed for fast building and random block placement patterns without manually changing slots.
 
-The system is designed for:
+## Features
 
-* randomized block placement
-* anti-pattern building
-* more natural construction flow
-* reducing repetitive slot usage
-* procedural/randomized building behavior
-* configurable weighted hotbar management
+* Random hotbar block selection
+* Smart weighted placement system
+* Fully customizable slot chances
+* Pattern-based placement mode
+* Overlay icon near crosshair
+* Configurable rules and behavior
+* Mod Menu support
+* Client-side only
 
-The mod operates entirely on the client side and integrates directly into Minecraft's block placement pipeline.
+## Modes
+
+* **Random** — pure random block selection
+* **Smart** — avoids repetitive placements
+* **Custom** — weighted chances and advanced rules
+* **Pattern** — follows a custom pattern string
+
+## Default Keybind
+
+* Press **R** to enable/disable Random Placement mode.
