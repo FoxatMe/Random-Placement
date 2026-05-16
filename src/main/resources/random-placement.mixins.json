@@ -1,9 +1,9 @@
 {
   "required": true,
-  "package": "dev.foxatme.mixin",
+  "package": "dev.foxatme.placement.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "MultiPlayerGameModeMixin",
+    "MultiPlayerGameModeMixin"
   ],
   "injectors": {
     "defaultRequire": 1

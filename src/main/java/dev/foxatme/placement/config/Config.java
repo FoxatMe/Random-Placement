@@ -1,4 +1,4 @@
-package dev.foxatme.config;
+package dev.foxatme.placement.config;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;

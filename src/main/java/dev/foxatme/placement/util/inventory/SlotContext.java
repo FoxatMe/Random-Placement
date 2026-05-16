@@ -1,4 +1,4 @@
-package dev.foxatme.util.inventory;
+package dev.foxatme.placement.util.inventory;
 
 import java.util.List;
 import java.util.Random;

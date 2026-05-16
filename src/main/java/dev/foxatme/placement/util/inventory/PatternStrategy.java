@@ -1,6 +1,6 @@
-package dev.foxatme.util.inventory;
+package dev.foxatme.placement.util.inventory;
 
-import dev.foxatme.config.Config;
+import dev.foxatme.placement.config.Config;
 import net.minecraft.client.player.LocalPlayer;
 
 import java.util.HashMap;

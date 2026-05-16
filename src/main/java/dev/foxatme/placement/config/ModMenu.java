@@ -1,4 +1,4 @@
-package dev.foxatme.config;
+package dev.foxatme.placement.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
