@@ -1,7 +1,7 @@
-package dev.foxatme.util;
+package dev.foxatme.placement.util;
 
-import dev.foxatme.config.Config;
-import dev.foxatme.util.inventory.*;
+import dev.foxatme.placement.config.Config;
+import dev.foxatme.placement.util.inventory.*;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.item.BlockItem;
 

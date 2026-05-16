@@ -1,7 +1,7 @@
-package dev.foxatme.client;
+package dev.foxatme.placement.client;
 
-import dev.foxatme.config.Config;
-import dev.foxatme.util.InventoryUtils;
+import dev.foxatme.placement.config.Config;
+import dev.foxatme.placement.util.InventoryUtils;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 

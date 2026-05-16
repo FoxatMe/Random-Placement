@@ -1,4 +1,4 @@
-package dev.foxatme.config;
+package dev.foxatme.placement.config;
 
 import me.shedaniel.clothconfig2.api.ConfigBuilder;
 import me.shedaniel.clothconfig2.api.ConfigEntryBuilder;

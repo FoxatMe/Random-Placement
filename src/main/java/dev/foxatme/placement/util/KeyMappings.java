@@ -1,6 +1,6 @@
-package dev.foxatme.util;
+package dev.foxatme.placement.util;
 
-import dev.foxatme.config.Config;
+import dev.foxatme.placement.config.Config;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;

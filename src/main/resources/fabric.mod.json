@@ -17,10 +17,10 @@
 	"environment": "client",
 	"entrypoints": {
 		"client": [
-			"dev.foxatme.client.RandomPlacementClient"
+			"dev.foxatme.placement.client.RandomPlacementClient"
 		],
         "modmenu": [
-          "dev.foxatme.config.ModMenu"
+          "dev.foxatme.placement.config.ModMenu"
         ]
 	},
 	"mixins": [

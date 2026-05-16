@@ -1,6 +1,6 @@
-package dev.foxatme.client;
+package dev.foxatme.placement.client;
 
-import dev.foxatme.config.Config;
+import dev.foxatme.placement.config.Config;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.minecraft.client.Minecraft;
@@ -37,13 +37,13 @@ public class OverlayRenderer {
                     }
 
                     String texName = switch (Config.overlayIcon) {
-                        case BLOCK -> "block";
+                        case BLOCK -> "rp_icon";
                         case FOX -> "fox";
                         case FOX_MONO -> "fox_mono";
                     };
 
                     Identifier tex = Identifier.parse(
-                            "random-placement:textures/gui/random-placement/" + texName + ".png"
+                            "random-placement:textures/gui/" + texName + ".png"
                     );
 
                     graphics.blit(

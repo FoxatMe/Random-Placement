@@ -1,4 +1,4 @@
-package dev.foxatme.config;
+package dev.foxatme.placement.config;
 
 public class OverlayConfig {
 
